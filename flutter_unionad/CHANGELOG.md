@@ -1,3 +1,7 @@
+## 3.0.1
+* unionad_android升级1.0.1
+* unionad_ios升级1.0.1
+
 ## 3.0.0
 * 重构插件，分平台各自实现
 * android sdk升级7.8.1.4

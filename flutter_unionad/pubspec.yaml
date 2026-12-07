@@ -1,6 +1,6 @@
 name: flutter_unionad
 description: 字节跳动 穿山甲广告Flutter版
-version: 3.0.0
+version: 3.0.1
 homepage: https://github.com/gstory0404/flutter_unionad
 
 environment:
@@ -10,18 +10,10 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-#  unionad_interface:
-#    path: ../unionad_interface
-#  unionad_android:
-#    path: ../unionad_android
-#  unionad_ios:
-#    path: ../unionad_ios
-#  unionad_ohos:
-#    path: ../unionad_ohos
   unionad_interface: ^1.0.0
-  unionad_android: ^1.0.0
-  unionad_ios: ^1.0.0
-  unionad_ohos: ^1.0.0
+  unionad_android: ^1.0.1
+  unionad_ios: ^1.0.1
+  unionad_ohos: ^1.0.1
 
 dev_dependencies:
   flutter_test:

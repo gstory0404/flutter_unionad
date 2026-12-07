@@ -1,0 +1,2 @@
+# The example can use hosted packages when run from the published archive.
+/example/pubspec_overrides.yaml

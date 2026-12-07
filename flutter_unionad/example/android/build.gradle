@@ -1,13 +1,6 @@
-buildscript {
-    repositories {
-        google()
-//        jcenter()
-        mavenCentral()
-    }
-
-    dependencies {
-        classpath 'com.android.tools.build:gradle:7.4.2'
-    }
+plugins {
+    id "com.android.application" apply false
+    id "org.jetbrains.kotlin.android" apply false
 }
 
 allprojects {
@@ -23,6 +16,14 @@ subprojects {
 }
 subprojects {
     project.evaluationDependsOn(':app')
+}
+
+// Compile the ad plugin against the same SDK as the example app.
+def unionadAndroid = findProject(':unionad_android')
+unionadAndroid?.plugins?.withId('com.android.library') {
+    unionadAndroid.androidComponents.finalizeDsl { library ->
+        library.compileSdk = project(':app').android.compileSdk
+    }
 }
 
 tasks.register("clean", Delete) {

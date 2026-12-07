@@ -1,0 +1,10 @@
+# Resolve the example against the sibling packages in this repository.
+dependency_overrides:
+  unionad_interface:
+    path: ../../unionad_interface
+  unionad_android:
+    path: ../../unionad_android
+  unionad_ios:
+    path: ../../unionad_ios
+  unionad_ohos:
+    path: ../../unionad_ohos
