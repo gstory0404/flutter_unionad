@@ -1,3 +1,6 @@
+## 3.0.2
+* unionad_android升级1.0.2
+
 ## 3.0.1
 * unionad_android升级1.0.1
 * unionad_ios升级1.0.1
