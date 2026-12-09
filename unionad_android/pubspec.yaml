@@ -1,6 +1,6 @@
 name: unionad_android
 description: Android implementation of the flutter_unionad plugin.
-version: 1.0.1
+version: 1.0.2
 homepage: https://github.com/gstory0404/flutter_unionad
 
 environment:
